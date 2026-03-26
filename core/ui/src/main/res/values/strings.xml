@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loan_consumer">Потребительский кредит</string>
+    <string name="loan_consumer_description">Деньги на любые покупки и расходы. Оформление по паспорту и доходу.</string>
+
+    <string name="loan_credit">Кредитная карта</string>
+    <string name="loan_credit_description">Лимит на ежедневные покупки. Заполните данные и подтвердите доход.</string>
+
+    <string name="loan_mortgage">Ипотека</string>
+    <string name="loan_mortgage_description">Кредит на покупку жилья. Укажите адрес объекта.</string>
+
+    <string name="loan_auto">Автокредит</string>
+    <string name="loan_auto_description">Кредит на покупку автомобиля. Понадобятся данные авто и документы.</string>
+
+    <string name="loan_leasing">Лизинг</string>
+    <string name="loan_leasing_description">Лизинг на нужные покупки. Понадобятся данные и документы.</string>
+
+    <string name="loan_leasing_object_type_auto">Авто</string>
+    <string name="loan_leasing_object_type_equipment">Оборудование</string>
+    <string name="loan_leasing_object_type_real_estate">Недвижимость</string>
+    <string name="loan_leasing_object_type_other">Другое</string>
+</resources>

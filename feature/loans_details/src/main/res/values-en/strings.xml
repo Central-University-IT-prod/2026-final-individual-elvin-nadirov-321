@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loan_details_title">Application information</string>
+    <string name="loan_details_empty_value">—</string>
+
+    <string name="loan_details_section_application">General information</string>
+    <string name="loan_details_section_personal">Personal data</string>
+    <string name="loan_details_section_contacts">Contacts</string>
+    <string name="loan_details_section_work">Work</string>
+    <string name="loan_details_section_params">Loan parameters</string>
+
+    <string name="loan_details_field_loan_type">Loan type</string>
+    <string name="loan_details_field_full_name">Full name</string>
+    <string name="loan_details_field_probability">Confirmation probability</string>
+    <string name="loan_details_field_last_name">Last name</string>
+    <string name="loan_details_field_first_name">First name</string>
+    <string name="loan_details_field_middle_name">Middle name</string>
+    <string name="loan_details_field_passport_series_number">Passport series and number</string>
+    <string name="loan_details_field_passport_issued_by">Issued by</string>
+    <string name="loan_details_field_passport_issued_date">Issue date</string>
+    <string name="loan_details_field_passport_dept_code">Department code</string>
+    <string name="loan_details_field_inn">TIN</string>
+    <string name="loan_details_field_snils">SNILS</string>
+    <string name="loan_details_field_address">Permanent registration address</string>
+    <string name="loan_details_field_email">Email</string>
+    <string name="loan_details_field_phone">Phone number</string>
+    <string name="loan_details_field_postal_code">Postal code</string>
+    <string name="loan_details_field_organization">Organization name</string>
+    <string name="loan_details_field_employer_inn">Employer TIN</string>
+    <string name="loan_details_field_income">Monthly income</string>
+    <string name="loan_details_field_desired_amount">Desired loan amount</string>
+    <string name="loan_details_field_mortgage_desired_amount">Desired mortgage amount</string>
+    <string name="loan_details_field_object_address">Property address</string>
+    <string name="loan_details_field_car_brand">Car brand</string>
+    <string name="term_months_format">%d mos.</string>
+    <string name="loan_details_field_term">Term (months)</string>
+    <string name="loan_details_field_no_extra_params">Additional parameters</string>
+
+    <string name="loan_details_field_object_type">Object type</string>
+    <string name="loan_details_field_object_description">Object description</string>
+    <string name="loan_details_field_cost">Object cost</string>
+    <string name="loan_details_field_advance_percent">Advance (%)</string>
+    <string name="loan_details_field_financing_amount">Financing amount</string>
+
+    <string name="loan_details_leasing_object_type_auto">Auto</string>
+    <string name="loan_details_leasing_object_type_equipment">Equipment</string>
+    <string name="loan_details_leasing_object_type_real_estate">Real estate</string>
+    <string name="loan_details_leasing_object_type_other">Other</string>
+
+    <string name="loan_details_probability_high">High</string>
+    <string name="loan_details_probability_medium">Medium</string>
+    <string name="loan_details_probability_low">Low</string>
+    <string name="loan_details_probability_none">—</string>
+    <string name="loan_details_field_level">Level</string>
+
+    <string name="loan_details_comparison_title">Comparison with applications of the same type</string>
+    <string name="loan_details_comparison_empty">No other applications of this type for comparison</string>
+    <string name="loan_details_comparison_info">Information</string>
+    <string name="loan_details_comparison_your_loan">Your application</string>
+    <string name="loan_details_comparison_average">Average</string>
+
+    <string name="loan_details_back">Back</string>
+</resources>

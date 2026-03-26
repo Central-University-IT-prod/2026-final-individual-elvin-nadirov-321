@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">LoanHub</string>
+
+    <string name="bottom_item_loans">Loans</string>
+    <string name="bottom_item_my_loans">My applications</string>
+    <string name="bottom_item_exchange">Conversion</string>
+
+    <string name="onboarding_step_1_title">Choose loan type</string>
+    <string name="onboarding_step_1_description">Auto loan, consumer credit, mortgage, card or leasing — apply in minutes</string>
+
+    <string name="onboarding_step_2_title">Simple application form</string>
+    <string name="onboarding_step_2_description">Enter data in a few steps: passport, contacts and loan parameters</string>
+
+    <string name="onboarding_step_3_title">All applications in one place</string>
+    <string name="onboarding_step_3_description">Track status, export data and create similar applications</string>
+
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Start</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="my_loans_title">Мои заявки</string>
+    <string name="my_loans_empty_message">У вас пока нет заявок на кредит</string>
+    <string name="my_loans_amount_format">Сумма: %s</string>
+    <string name="my_loans_term_format">Срок: %d мес.</string>
+    <string name="my_loans_date_format">Создана: %s</string>
+    <string name="my_loans_delete_action">Удалить</string>
+    <string name="my_loans_details_action">Подробнее</string>
+    <string name="my_loans_create_similar_action">Создать похожее</string>
+    <string name="my_loans_export_csv">Экспорт CSV</string>
+    <string name="my_loans_export_json">Экспорт JSON</string>
+
+    <string name="my_loans_newest_first">Сначала новые</string>
+    <string name="my_loans_oldest_first">Сначала старые</string>
+
+    <string name="my_loans_export_success">Файл сохранен</string>
+    <string name="my_loans_export_error">Возникла ошибка при сохранении</string>
+    <string name="my_loans_import_error">возникла ошибка</string>
+    <string name="my_loans_import_action">Импорт</string>
+
+    <string name="my_loans_loan_is_deleted">Заявка была удалена</string>
+    <string name="my_loans_undo_action">Отменить</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="currency_rates_title">Currency conversion</string>
+
+    <string name="currency_rates_error_title">An error occurred</string>
+    <string name="currency_rates_retry">Try again</string>
+
+    <string name="currency_rates_amount_label">Amount</string>
+    <string name="currency_rates_amount_placeholder">1000</string>
+    <string name="currency_rates_currency_label">Currency</string>
+    <string name="currency_rates_convert">Convert</string>
+</resources>

@@ -1,0 +1,18 @@
+stages:
+  - test
+
+variables:
+  GRADLE_USER_HOME: "$CI_PROJECT_DIR/.gradle"
+
+cache:
+  key: gradle
+  paths:
+    - .gradle/wrapper
+    - .gradle/caches
+
+unit_tests:
+  stage: test
+  image: ghcr.io/cirruslabs/android-sdk:35
+  script:
+    - chmod +x ./gradlew
+    - ./gradlew --no-daemon testDebugUnitTest

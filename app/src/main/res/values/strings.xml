@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">LoanHub</string>
+
+    <string name="bottom_item_loans">Кредиты</string>
+    <string name="bottom_item_my_loans">Мои заявки</string>
+    <string name="bottom_item_exchange">Конвертация</string>
+
+    <string name="onboarding_step_1_title">Выберите тип кредита</string>
+    <string name="onboarding_step_1_description">Автокредит, потребительский, ипотека, кредит или лизинг - оформите заявку за минуты</string>
+
+    <string name="onboarding_step_2_title">Простая форма заявки</string>
+    <string name="onboarding_step_2_description">Укажите данные в несколько шагов: паспорт, контакты и параметры кредита</string>
+
+    <string name="onboarding_step_3_title">Все заявки в одном месте</string>
+    <string name="onboarding_step_3_description">Следите за статусом, экспортируйте данные и создавайте похожие заявки</string>
+
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_next">Дальше</string>
+    <string name="onboarding_start">Начать</string>
+</resources>

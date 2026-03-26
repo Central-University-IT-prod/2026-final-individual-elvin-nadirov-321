@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="currency_rates_title">Конвертация валют</string>
+
+    <string name="currency_rates_error_title">Возникла ошибка</string>
+    <string name="currency_rates_retry">Попробовать еще раз</string>
+
+    <string name="currency_rates_amount_label">Сумма</string>
+    <string name="currency_rates_amount_placeholder">1000</string>
+    <string name="currency_rates_currency_label">Валюта</string>
+    <string name="currency_rates_convert">Конвертировать</string>
+</resources>

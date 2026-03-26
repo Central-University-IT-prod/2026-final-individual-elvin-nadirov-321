@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="my_loans_title">My applications</string>
+    <string name="my_loans_empty_message">You have no loan applications yet</string>
+    <string name="my_loans_amount_format">Amount: %s</string>
+    <string name="my_loans_term_format">Term: %d mos.</string>
+    <string name="my_loans_date_format">Created: %s</string>
+    <string name="my_loans_delete_action">Delete</string>
+    <string name="my_loans_details_action">Details</string>
+    <string name="my_loans_create_similar_action">Create similar</string>
+    <string name="my_loans_export_csv">Export CSV</string>
+    <string name="my_loans_export_json">Export JSON</string>
+
+    <string name="my_loans_newest_first">Newest first</string>
+    <string name="my_loans_oldest_first">Oldest first</string>
+
+    <string name="my_loans_export_success">File saved</string>
+    <string name="my_loans_export_error">An error occurred while saving</string>
+    <string name="my_loans_import_error">An error occurred</string>
+    <string name="my_loans_import_action">Import</string>
+
+    <string name="my_loans_loan_is_deleted">Application was deleted</string>
+    <string name="my_loans_undo_action">Undo</string>
+</resources>

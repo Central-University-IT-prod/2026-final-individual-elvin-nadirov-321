@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loan_consumer">Consumer credit</string>
+    <string name="loan_consumer_description">Money for any purchases and expenses. Apply with passport and income proof.</string>
+
+    <string name="loan_credit">Credit card</string>
+    <string name="loan_credit_description">Credit limit for daily purchases. Fill in details and confirm income.</string>
+
+    <string name="loan_mortgage">Mortgage</string>
+    <string name="loan_mortgage_description">Loan for housing purchase. Specify the property address.</string>
+
+    <string name="loan_auto">Auto loan</string>
+    <string name="loan_auto_description">Loan for car purchase. Vehicle details and documents required.</string>
+
+    <string name="loan_leasing">Leasing</string>
+    <string name="loan_leasing_description">Leasing for needed purchases. Details and documents required.</string>
+
+    <string name="loan_leasing_object_type_auto">Auto</string>
+    <string name="loan_leasing_object_type_equipment">Equipment</string>
+    <string name="loan_leasing_object_type_real_estate">Real estate</string>
+    <string name="loan_leasing_object_type_other">Other</string>
+</resources>

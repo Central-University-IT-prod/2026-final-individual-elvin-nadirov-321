@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loans_title">Кредиты</string>
+
+    <string name="loan_personal_data">Персональные данные</string>
+    <string name="loan_contacts">Контакты</string>
+    <string name="loan_work_and_params">Работа и параметры</string>
+
+    <string name="create_loan_step_1">Шаг 1 из 4</string>
+    <string name="create_loan_step_2">Шаг 2 из 4</string>
+    <string name="create_loan_step_3">Шаг 3 из 4</string>
+    <string name="create_loan_step_4">Шаг 4 из 4</string>
+
+    <string name="loan_personal_fio_label">
+        ФИО (берется первые 3 слова)
+    </string>
+    <string name="loan_personal_fio_placeholder">
+        Кузнецов Михаил Александрович
+    </string>
+
+    <string name="loan_personal_first_name_label">
+        Имя
+    </string>
+    <string name="loan_personal_first_name_placeholder">
+        Михаил
+    </string>
+
+    <string name="loan_personal_last_name_label">
+        Фамилия
+    </string>
+    <string name="loan_personal_last_name_placeholder">
+        Кузнецов
+    </string>
+
+    <string name="loan_personal_middle_name_label">
+        Отчество
+    </string>
+    <string name="loan_personal_middle_name_placeholder">
+        Александрович
+    </string>
+
+    <string name="loan_personal_passport_series_number_label">
+        Серия и номер паспорта
+    </string>
+    <string name="loan_personal_passport_series_number_placeholder">
+        0000 000000
+    </string>
+
+    <string name="loan_personal_passport_issued_by_label">
+        Кем выдан
+    </string>
+    <string name="loan_personal_passport_issued_by_placeholder">
+        Т-Банк
+    </string>
+
+    <string name="loan_personal_passport_issued_date_label">
+        Дата выдачи
+    </string>
+    <string name="loan_personal_passport_issued_date_placeholder">
+        Выберите дату
+    </string>
+
+    <string name="loan_personal_passport_dept_code_label">
+        Код подразделения
+    </string>
+    <string name="loan_personal_passport_dept_code_placeholder">
+        000-000
+    </string>
+
+    <string name="loan_personal_passport_series_number_error">
+        Поле должно состоять из 10 цифр
+    </string>
+    <string name="loan_personal_passport_dept_code_error">
+        Поле должно состоять из 6 цифр
+    </string>
+    <string name="loan_personal_fio_min_words_error">
+        ФИО должно содержать минимум 3 слова
+    </string>
+    <string name="loan_personal_fio_max_length_error">
+        ФИО должно быть не длиннее 100 символов
+    </string>
+    <string name="loan_personal_first_name_max_length_error">
+        Имя должно быть не длиннее 100 символов
+    </string>
+    <string name="loan_personal_last_name_max_length_error">
+        Фамилия должна быть не длиннее 100 символов
+    </string>
+    <string name="loan_personal_middle_name_max_length_error">
+        Отчество должно быть не длиннее 100 символов
+    </string>
+    <string name="loan_personal_inn_error">Поле должно состоять из 12 цифр</string>
+    <string name="loan_personal_snils_error">Поле должно состоять из 11 цифр</string>
+
+    <string name="loan_personal_inn_label">ИНН</string>
+    <string name="loan_personal_inn_placeholder">000000000000</string>
+
+    <string name="loan_personal_snils_label">СНИЛС</string>
+    <string name="loan_personal_snils_placeholder">000-000-000 00</string>
+
+    <string name="loan_contacts_address_label">Адрес постоянной регистрации</string>
+    <string name="loan_contacts_address_placeholder">ул. Грузинский Вал 7</string>
+
+    <string name="loan_contacts_email_label">Почта</string>
+    <string name="loan_contacts_email_placeholder">imZontik@tbank.com</string>
+
+    <string name="loan_contacts_phone_label">Номер телефона</string>
+    <string name="loan_contacts_phone_placeholder">+7 000 000 00 00</string>
+
+    <string name="loan_contacts_postal_code_label">Почтовый индекс</string>
+    <string name="loan_contacts_postal_code_placeholder">000000</string>
+
+    <string name="loan_contacts_email_error">Почта должна выглядеть так: post@gmail.com</string>
+    <string name="loan_contacts_phone_error">Поле должно состоять из 10 цифр</string>
+    <string name="loan_contacts_postal_code_error">Поле должно состоять из 6 цифр</string>
+
+    <string name="loan_work_and_params_organization_label">
+        Название организации
+    </string>
+    <string name="loan_work_and_params_organization_placeholder">
+        Т-Банк
+    </string>
+
+    <string name="loan_work_and_params_employeer_inn_label">
+        ИНН работадателя
+    </string>
+    <string name="loan_work_and_params_employeer_inn_placeholder">
+        0000000000
+    </string>
+
+    <string name="loan_work_and_params_income_label">
+        Ежемесячный доход
+    </string>
+    <string name="loan_work_and_params_income_placeholder">
+        10000
+    </string>
+
+    <string name="term_months_format">%d мес.</string>
+    <string name="loan_work_and_params_term_label">Срок (в месяцах)</string>
+    <string name="loan_work_and_params_term_placeholder">12</string>
+
+    <string name="loan_work_and_params_desired_amount_label">
+        Желаемая сумма кредита
+    </string>
+    <string name="loan_work_and_params_desired_amount_placeholder">
+        100000
+    </string>
+
+    <string name="loan_work_and_params_mortgage_desired_amount_label">
+        Желаемая сумма ипотечного кредита
+    </string>
+    <string name="loan_work_and_params_mortgage_desired_amount_placeholder">
+        1000000
+    </string>
+
+    <string name="loan_work_and_params_object_address_label">
+        Адрес объекта покупки
+    </string>
+    <string name="loan_work_and_params_object_address_placeholder">
+        Точка Банк
+    </string>
+
+    <string name="loan_work_and_params_car_brand_label">
+        Марка автомобиля
+    </string>
+    <string name="loan_work_and_params_car_brand_placeholder">
+        BMW
+    </string>
+    <string name="loan_work_and_params_organization_max_length_error">
+        Поле должно быть не длиннее 100 символов
+    </string>
+    <string name="loan_work_and_params_employeer_inn_error">
+        Поле должно состоять из 10 цифр
+    </string>
+    <string name="loan_work_and_params_income_range_error">
+        Сумма должна быть в диапазоне от 1 до 100 млн
+    </string>
+    <string name="loan_work_and_params_desired_amount_range_error">
+        Сумма должна быть в диапазоне от 1 до 100 млн
+    </string>
+    <string name="loan_work_and_params_term_range_error">
+        Срок должен быть в диапазоне от 1 до 360 месяцев
+    </string>
+
+    <string name="loan_work_and_params_object_type_label">Тип объекта</string>
+    <string name="loan_work_and_params_object_type_placeholder">Выберите</string>
+    <string name="loan_work_and_params_object_description_label">Описание объекта</string>
+    <string name="loan_work_and_params_object_description_placeholder">Toyota Camry</string>
+    <string name="loan_work_and_params_cost_label">Стоимость объекта</string>
+    <string name="loan_work_and_params_cost_placeholder">1000000</string>
+    <string name="loan_work_and_params_advance_percent_label">Аванс (%)</string>
+    <string name="loan_work_and_params_advance_percent_placeholder">30</string>
+    <string name="loan_work_and_params_financing_amount_label">Сумма финансирования</string>
+    <string name="loan_work_and_params_cost_range_error">Стоимость должна быть в диапазоне от 1 до 100 млн</string>
+    <string name="loan_work_and_params_advance_percent_error">Аванс должен быть от 0 до 100</string>
+    <string name="loan_work_and_params_object_type_error">Выберите тип объекта</string>
+    <string name="loan_work_and_params_object_description_max_length_error">Описание должно быть не длиннее 200 символов</string>
+
+    <string name="loan_preview_title">Предпросмотр заявки</string>
+    <string name="loan_preview_section_application">Общая информация</string>
+    <string name="loan_preview_section_personal">Персональные данные</string>
+    <string name="loan_preview_section_contacts">Контакты</string>
+    <string name="loan_preview_section_work">Работа</string>
+    <string name="loan_preview_section_params">Параметры кредита</string>
+    <string name="loan_preview_field_loan_type">Тип кредита</string>
+    <string name="loan_preview_field_full_name">ФИО</string>
+    <string name="loan_preview_no_extra_params">Дополнительные параметры</string>
+    <string name="loan_preview_empty_value">—</string>
+
+    <string name="loan_currency">Валюта</string>
+
+    <string name="confirm">Подтвердить</string>
+    <string name="dismiss">Отменить</string>
+
+    <string name="next">Далее</string>
+    <string name="save">Сохранить</string>
+    <string name="back">Назад</string>
+</resources>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loans_title">Loans</string>
+
+    <string name="loan_personal_data">Personal data</string>
+    <string name="loan_contacts">Contacts</string>
+    <string name="loan_work_and_params">Work and parameters</string>
+
+    <string name="create_loan_step_1">Step 1 of 4</string>
+    <string name="create_loan_step_2">Step 2 of 4</string>
+    <string name="create_loan_step_3">Step 3 of 4</string>
+    <string name="create_loan_step_4">Step 4 of 4</string>
+
+    <string name="loan_personal_fio_label">Full name (first 3 words)</string>
+    <string name="loan_personal_fio_placeholder">Smith John Michael</string>
+
+    <string name="loan_personal_first_name_label">First name</string>
+    <string name="loan_personal_first_name_placeholder">John</string>
+
+    <string name="loan_personal_last_name_label">Last name</string>
+    <string name="loan_personal_last_name_placeholder">Smith</string>
+
+    <string name="loan_personal_middle_name_label">Middle name</string>
+    <string name="loan_personal_middle_name_placeholder">Michael</string>
+
+    <string name="loan_personal_passport_series_number_label">Passport series and number</string>
+    <string name="loan_personal_passport_series_number_placeholder">0000 000000</string>
+
+    <string name="loan_personal_passport_issued_by_label">Issued by</string>
+    <string name="loan_personal_passport_issued_by_placeholder">Bank</string>
+
+    <string name="loan_personal_passport_issued_date_label">Issue date</string>
+    <string name="loan_personal_passport_issued_date_placeholder">Select date</string>
+
+    <string name="loan_personal_passport_dept_code_label">Department code</string>
+    <string name="loan_personal_passport_dept_code_placeholder">000-000</string>
+
+    <string name="loan_personal_passport_series_number_error">Field must consist of 10 digits</string>
+    <string name="loan_personal_passport_dept_code_error">Field must consist of 6 digits</string>
+    <string name="loan_personal_fio_min_words_error">Full name must contain at least 3 words</string>
+    <string name="loan_personal_fio_max_length_error">Full name must be no longer than 100 characters</string>
+    <string name="loan_personal_first_name_max_length_error">First name must be no longer than 100 characters</string>
+    <string name="loan_personal_last_name_max_length_error">Last name must be no longer than 100 characters</string>
+    <string name="loan_personal_middle_name_max_length_error">Middle name must be no longer than 100 characters</string>
+    <string name="loan_personal_inn_error">Field must consist of 12 digits</string>
+    <string name="loan_personal_snils_error">Field must consist of 11 digits</string>
+
+    <string name="loan_personal_inn_label">TIN</string>
+    <string name="loan_personal_inn_placeholder">000000000000</string>
+
+    <string name="loan_personal_snils_label">SNILS</string>
+    <string name="loan_personal_snils_placeholder">000-000-000 00</string>
+
+    <string name="loan_contacts_address_label">Permanent registration address</string>
+    <string name="loan_contacts_address_placeholder">Street Address 7</string>
+
+    <string name="loan_contacts_email_label">Email</string>
+    <string name="loan_contacts_email_placeholder">user@example.com</string>
+
+    <string name="loan_contacts_phone_label">Phone number</string>
+    <string name="loan_contacts_phone_placeholder">+7 000 000 00 00</string>
+
+    <string name="loan_contacts_postal_code_label">Postal code</string>
+    <string name="loan_contacts_postal_code_placeholder">000000</string>
+
+    <string name="loan_contacts_email_error">Email should look like: post@gmail.com</string>
+    <string name="loan_contacts_phone_error">Field must consist of 10 digits</string>
+    <string name="loan_contacts_postal_code_error">Field must consist of 6 digits</string>
+
+    <string name="loan_work_and_params_organization_label">Organization name</string>
+    <string name="loan_work_and_params_organization_placeholder">Bank</string>
+
+    <string name="loan_work_and_params_employeer_inn_label">Employer TIN</string>
+    <string name="loan_work_and_params_employeer_inn_placeholder">0000000000</string>
+
+    <string name="loan_work_and_params_income_label">Monthly income</string>
+    <string name="loan_work_and_params_income_placeholder">10000</string>
+
+    <string name="term_months_format">%d mos.</string>
+    <string name="loan_work_and_params_term_label">Term (months)</string>
+    <string name="loan_work_and_params_term_placeholder">12</string>
+
+    <string name="loan_work_and_params_desired_amount_label">Desired loan amount</string>
+    <string name="loan_work_and_params_desired_amount_placeholder">100000</string>
+
+    <string name="loan_work_and_params_mortgage_desired_amount_label">Desired mortgage amount</string>
+    <string name="loan_work_and_params_mortgage_desired_amount_placeholder">1000000</string>
+
+    <string name="loan_work_and_params_object_address_label">Property address</string>
+    <string name="loan_work_and_params_object_address_placeholder">Bank</string>
+
+    <string name="loan_work_and_params_car_brand_label">Car brand</string>
+    <string name="loan_work_and_params_car_brand_placeholder">BMW</string>
+    <string name="loan_work_and_params_organization_max_length_error">Field must be no longer than 100 characters</string>
+    <string name="loan_work_and_params_employeer_inn_error">Field must consist of 10 digits</string>
+    <string name="loan_work_and_params_income_range_error">Amount must be in range from 1 to 100 million</string>
+    <string name="loan_work_and_params_desired_amount_range_error">Amount must be in range from 1 to 100 million</string>
+    <string name="loan_work_and_params_term_range_error">Term must be in range from 1 to 360 months</string>
+
+    <string name="loan_work_and_params_object_type_label">Object type</string>
+    <string name="loan_work_and_params_object_type_placeholder">Select</string>
+    <string name="loan_work_and_params_object_description_label">Object description</string>
+    <string name="loan_work_and_params_object_description_placeholder">Toyota Camry</string>
+    <string name="loan_work_and_params_cost_label">Object cost</string>
+    <string name="loan_work_and_params_cost_placeholder">1000000</string>
+    <string name="loan_work_and_params_advance_percent_label">Advance (%)</string>
+    <string name="loan_work_and_params_advance_percent_placeholder">30</string>
+    <string name="loan_work_and_params_financing_amount_label">Financing amount</string>
+    <string name="loan_work_and_params_cost_range_error">Cost must be in range from 1 to 100 million</string>
+    <string name="loan_work_and_params_advance_percent_error">Advance must be from 0 to 100</string>
+    <string name="loan_work_and_params_object_type_error">Select object type</string>
+    <string name="loan_work_and_params_object_description_max_length_error">Description must be no longer than 200 characters</string>
+
+    <string name="loan_preview_title">Application preview</string>
+    <string name="loan_preview_section_application">General information</string>
+    <string name="loan_preview_section_personal">Personal data</string>
+    <string name="loan_preview_section_contacts">Contacts</string>
+    <string name="loan_preview_section_work">Work</string>
+    <string name="loan_preview_section_params">Loan parameters</string>
+    <string name="loan_preview_field_loan_type">Loan type</string>
+    <string name="loan_preview_field_full_name">Full name</string>
+    <string name="loan_preview_no_extra_params">Additional parameters</string>
+    <string name="loan_preview_empty_value">—</string>
+
+    <string name="loan_currency">Currency</string>
+
+    <string name="confirm">Confirm</string>
+    <string name="dismiss">Cancel</string>
+
+    <string name="next">Next</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+</resources>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loan_details_title">Информация о заявке</string>
+    <string name="loan_details_empty_value">—</string>
+
+    <string name="loan_details_section_application">Общая информация</string>
+    <string name="loan_details_section_personal">Персональные данные</string>
+    <string name="loan_details_section_contacts">Контакты</string>
+    <string name="loan_details_section_work">Работа</string>
+    <string name="loan_details_section_params">Параметры кредита</string>
+
+    <string name="loan_details_field_loan_type">Тип кредита</string>
+    <string name="loan_details_field_full_name">ФИО</string>
+    <string name="loan_details_field_probability">Вероятность подтверждения</string>
+    <string name="loan_details_field_last_name">Фамилия</string>
+    <string name="loan_details_field_first_name">Имя</string>
+    <string name="loan_details_field_middle_name">Отчество</string>
+    <string name="loan_details_field_passport_series_number">Серия и номер паспорта</string>
+    <string name="loan_details_field_passport_issued_by">Кем выдан</string>
+    <string name="loan_details_field_passport_issued_date">Дата выдачи</string>
+    <string name="loan_details_field_passport_dept_code">Код подразделения</string>
+    <string name="loan_details_field_inn">ИНН</string>
+    <string name="loan_details_field_snils">СНИЛС</string>
+    <string name="loan_details_field_address">Адрес постоянной регистрации</string>
+    <string name="loan_details_field_email">Почта</string>
+    <string name="loan_details_field_phone">Номер телефона</string>
+    <string name="loan_details_field_postal_code">Почтовый индекс</string>
+    <string name="loan_details_field_organization">Название организации</string>
+    <string name="loan_details_field_employer_inn">ИНН работодателя</string>
+    <string name="loan_details_field_income">Ежемесячный доход</string>
+    <string name="loan_details_field_desired_amount">Желаемая сумма кредита</string>
+    <string name="loan_details_field_mortgage_desired_amount">Желаемая сумма ипотечного кредита</string>
+    <string name="loan_details_field_object_address">Адрес объекта покупки</string>
+    <string name="loan_details_field_car_brand">Марка автомобиля</string>
+    <string name="term_months_format">%d мес.</string>
+    <string name="loan_details_field_term">Срок (в месяцах)</string>
+    <string name="loan_details_field_no_extra_params">Дополнительные параметры</string>
+
+    <string name="loan_details_field_object_type">Тип объекта</string>
+    <string name="loan_details_field_object_description">Описание объекта</string>
+    <string name="loan_details_field_cost">Стоимость объекта</string>
+    <string name="loan_details_field_advance_percent">Аванс (%)</string>
+    <string name="loan_details_field_financing_amount">Сумма финансирования</string>
+
+    <string name="loan_details_leasing_object_type_auto">Авто</string>
+    <string name="loan_details_leasing_object_type_equipment">Оборудование</string>
+    <string name="loan_details_leasing_object_type_real_estate">Недвижимость</string>
+    <string name="loan_details_leasing_object_type_other">Другое</string>
+
+    <string name="loan_details_probability_high">Высокая</string>
+    <string name="loan_details_probability_medium">Средняя</string>
+    <string name="loan_details_probability_low">Низкая</string>
+    <string name="loan_details_probability_none">—</string>
+    <string name="loan_details_field_level">Уровень</string>
+
+    <string name="loan_details_comparison_title">Сравнение с заявками того же типа</string>
+    <string name="loan_details_comparison_empty">Нет других заявок данного типа для сравнения</string>
+    <string name="loan_details_comparison_info">Информация</string>
+    <string name="loan_details_comparison_your_loan">Ваша заявка</string>
+    <string name="loan_details_comparison_average">Среднее</string>
+
+    <string name="loan_details_back">Назад</string>
+</resources>
